@@ -1,0 +1,1 @@
+print("⚔️ Hello, adventurer! The quest begins...")
